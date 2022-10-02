@@ -6,9 +6,9 @@
  * @package           Display_Reusable_Blocks
  *
  * @wordpress-plugin
- * Plugin Name:       Display Reusable Blocks
+ * Plugin Name:       Reusable Blocks Manager
  * Plugin URI:        https://homescriptone.com/plugins/display-reusable-blocks
- * Description:       A simple plugin displaying the Gutemberg Reusable blocks into the dashboard.
+ * Description:       Manage easily the reusable blocks created using Gutemberg within WordPress pages, posts, products blocks and other block types.
  * Version:           1.0.0
  * Author:            HomeScript
  * Author URI:        https://homescriptone.com
@@ -17,6 +17,7 @@
  * Text Domain:       display-reusable-blocks
  * Domain Path:       /languages
  */
+
 // If this file is called directly, abort.
 if ( ! defined( 'WPINC' ) ) {
 	die;

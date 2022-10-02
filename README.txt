@@ -8,7 +8,7 @@ Stable tag: 1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Manage the reusable blocks created using Gutemberg within WordPress pages, posts, products blocks and other block types. 
+Manage easily the reusable blocks created using Gutemberg within WordPress pages, posts, products blocks and other block types. 
 
 == Description ==
 
